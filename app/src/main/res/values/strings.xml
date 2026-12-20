@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">AirCom</string>
+
+    <!-- Navigation -->
+    <string name="nav_peers">Nearby</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="permissions_title">Allow Nearby Voice Access</string>
+    <string name="permissions_subtitle">To find phones around you and stream voice without internet or hotspots, AirCom needs Microphone and Nearby Devices permissions.</string>
+    <string name="permissions_grant_button">Allow Permissions</string>
+    <string name="permissions_mic_title">Microphone</string>
+    <string name="permissions_mic_desc">Lets people hear your voice when you talk.</string>
+    <string name="permissions_wifi_title">Nearby Devices</string>
+    <string name="permissions_wifi_desc">Finds phones close to you automatically.</string>
+    <string name="permissions_notif_title">Background Controls</string>
+    <string name="permissions_notif_desc">Keeps your intercom active even when your screen turns off.</string>
+
+    <!-- Peers Screen -->
+    <string name="peers_header_title">Nearby</string>
+    <string name="peers_scanning_active">Looking for nearby phones…</string>
+    <string name="peers_found_hint">Tap Call next to anyone to start talking</string>
+    <string name="peers_rescan">Scan</string>
+    <string name="peers_empty_title">No one nearby yet</string>
+    <string name="peers_empty_subtitle">Open AirCom on another phone nearby. Connection happens automatically—no internet or hotspot needed.</string>
+    <string name="guide_step_1_title">Open AirCom on both phones</string>
+    <string name="guide_step_1_desc">Keep the app open on the devices you want to reach.</string>
+    <string name="guide_step_2_title">Keep Wi-Fi turned on</string>
+    <string name="guide_step_2_desc">Phones on the same Wi-Fi or close by find each other in seconds.</string>
+    <string name="guide_step_3_title">Tap Call or pick a Channel</string>
+    <string name="guide_step_3_desc">Use Call for a private chat, or Channels to talk with a group.</string>
+    <string name="peers_how_to_connect">How to connect</string>
+    <string name="peers_call_button">Call</string>
+    <string name="peers_connecting">Connecting…</string>
+    <string name="peer_status_available">Ready nearby</string>
+
+    <!-- Channels Screen -->
+    <string name="channels_header_title">Channels</string>
+    <string name="channels_subtitle">Pick a room to talk with everyone nearby who joins.</string>
+    <string name="channels_create_button">New</string>
+    <string name="channels_join_button">Join</string>
+    <string name="channels_active_badge">Joined</string>
+    <string name="channels_create_dialog_title">Create a Channel</string>
+    <string name="channels_create_label">Channel Name</string>
+    <string name="channels_create_placeholder">e.g. Basecamp, Trail 2</string>
+    <string name="action_create">Create</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Active Session Deck -->
+    <string name="mode_ptt">Push-to-Talk</string>
+    <string name="mode_hands_free">Hands-Free</string>
+    <string name="ptt_hold_to_talk">HOLD TO TALK</string>
+    <string name="ptt_transmitting">TALKING</string>
+    <string name="hands_free_live">MIC LIVE</string>
+    <string name="hands_free_muted">MIC MUTED</string>
+    <string name="session_speaker">Speaker</string>
+    <string name="session_earpiece">Earpiece</string>
+    <string name="session_bluetooth">Bluetooth</string>
+    <string name="session_headset">Headset</string>
+    <string name="session_audio_output_title">Audio Output</string>
+    <string name="session_mute">Mute</string>
+    <string name="session_unmute">Unmute</string>
+    <string name="session_end">End</string>
+    <string name="session_incoming_call">Incoming Intercom Call</string>
+    <string name="session_accept">Answer</string>
+    <string name="session_decline">Decline</string>
+    <string name="session_ringing_out">Calling…</string>
+    <string name="session_cancel_call">Cancel</string>
+    <string name="session_noise_filter_on">Noise &amp; Wind Filter On</string>
+    <string name="session_noise_filter_off">Noise &amp; Wind Filter Off</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_callsign_label">Display Name</string>
+    <string name="settings_callsign_hint">Name shown to people nearby</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_default_mode">Default Talk Style</string>
+    <string name="settings_speaker_default">Start on Speakerphone</string>
+    <string name="settings_roger_beep">Walkie-Talkie Chime</string>
+    <string name="settings_auto_answer">Auto-Answer Private Calls</string>
+    <string name="settings_voice_section">Voice &amp; Wind Clarity</string>
+    <string name="settings_noise_cancel">Background Noise Cancellation</string>
+    <string name="settings_noise_cancel_desc">Isolates your voice and suppresses ambient chatter</string>
+    <string name="settings_wind_filter">Wind &amp; Rumble Cut</string>
+    <string name="settings_wind_filter_desc">Filters out outdoor wind buffeting and handling noise</string>
+    <string name="settings_voice_boost">Voice Clarity Boost</string>
+    <string name="settings_voice_boost_desc">Enhances speech presence so voices stay clear in noise</string>
+    <string name="settings_guide_title">How AirCom Works</string>
+    <string name="settings_guide_body">AirCom links nearby phones automatically over local Wi-Fi or direct phone-to-phone Wi-Fi—even without internet or a hotspot. Just keep Wi-Fi turned on on both devices.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">AirCom Intercom Session</string>
+    <string name="notif_channel_desc">Persistent controls for active offline voice intercom sessions</string>
+    <string name="notif_action_mute">Mute</string>
+    <string name="notif_action_unmute">Unmute</string>
+    <string name="notif_action_talk">Talk</string>
+    <string name="notif_action_pause">Hold</string>
+    <string name="notif_action_disconnect">End</string>
+</resources>

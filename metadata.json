@@ -1,0 +1,6 @@
+{
+  "name": "AirCom",
+  "description": "Offline Wi-Fi Direct and mDNS intercom with Push-to-Talk, Hands-Free calls, and group channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
